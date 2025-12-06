@@ -1,0 +1,14 @@
+#sirve para ignorar archivos y que mi proyecto no sea tan pesado 
+#para ignorar los archivos de node_modules
+node_modules/
+#para ignorar el package-lock.json
+package-lock.json
+#environment
+.env
+
+#IDE 
+.vscode/ 
+
+#so
+Thumbs.db
+.DS_Store
