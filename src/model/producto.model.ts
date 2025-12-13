@@ -1,6 +1,6 @@
 import { Model, DataTypes, CreationOptional, InferAttributes, InferCreationAttributes } from 'sequelize';
 import { sequelize } from '../config/database.js';
-import { CategoriaProducto } from '../types/producto.types.ts';
+import { CategoriaProducto } from '../types/producto.types.js';
 
 export class ProductoModel extends Model<
   InferAttributes<ProductoModel>,

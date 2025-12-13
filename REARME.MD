@@ -54,21 +54,21 @@ npx tsc --init
 Se instalaron los paquetes fundamentales para el servidor, seguridad, base de datos y validaciones.
 
 ### 4.1. Framework y Servidor Web:
-
+```
 npm install express cors dotenv
-
+```
 ### 4.2. Base de Datos (ORM y Driver):
-
+```
 npm install sequelize mysql2
-
+```
 ### 4.3. Seguridad y Middleware:
-
+```
 npm install helmet express-rate-limit
-
+```
 ### 4.4. Validación y Utilidades:
-
+```
 npm install zod pino pino-pretty
-
+```
 ### 4. Configuración del Entorno (.env)
 El sistema requiere la configuración de variables de entorno. Se ha implementado un sistema de validación que impide el arranque si estas no están definidas correctamente.
 
@@ -104,8 +104,48 @@ src/routes/: Definición de los endpoints y verbos HTTP.
 Los siguientes scripts fueron configurados en el package.json para facilitar el flujo de trabajo:
 
 Para desarrollo (con recarga en caliente):
-
+```
 npm run dev
+```
+
+![IMAGEN de captura 1](capturas_Proceso/paso_8.png)
+![IMAGEN de captura 1](capturas_Proceso/paso_8.1.png)
+
+### Fecha 12 de Diciembre 2025
+
+
+### Aseguramiento de la Calidad (Testing Unitario)
+Como parte de la actividad autónoma, se implementaron pruebas unitarias utilizando Jest.
+
+### Configuración
+Se configuró Jest para trabajar con TypeScript y módulos ES (ESM), habilitando sourceMap para una correcta lectura de la cobertura.
+
+Comandos:
+
+Ejecutar tests: npm test
+
+Generar reporte de cobertura: npm test -- --coverage
+
+### Suites de Pruebas
+Se desarrollaron dos suites de pruebas principales:
+
+Repository Tests (__tests__/producto.repository.test.ts):
+
+Se validaron los métodos CRUD: create, findAll, findById, update, delete.
+
+Se utilizó Mocking para simular el comportamiento de Sequelize sin tocar la base de datos real.
+
+Schema Tests (__tests__/producto.schema.test.ts):
+
+Se validaron las reglas de negocio definidas en Zod.
+
+Casos probados: Tipos de datos correctos, validación de longitud mínima, rechazo de precios negativos, categorías permitidas.
+
+### Reporte de Cobertura de Código
+Se logró una cobertura del 100% en las capas críticas analizadas (Repositorios, Esquemas y Tipos).
+
+![IMAGEN de captura 10](capturas_Proceso/captura_10.png)
 
 
 
+La implementación de mapas de código en línea (inlineSourceMap) y la configuración correcta de ts-jest permitieron verificar que toda la lógica de acceso a datos y validación está correctamente protegida por pruebas automatizadas.
