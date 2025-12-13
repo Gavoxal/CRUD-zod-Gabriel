@@ -10,7 +10,7 @@
     "outDir": "./dist",
     "rootDir": "./src",
     "types": ["jest", "node"],
-    "sourceMap": true   // <--- ¡AGREGA ESTA LÍNEA!
+    "sourceMap": true   
   },
   "include": ["src/**/*", "__tests__/**/*"],
   "exclude": ["node_modules"]

@@ -11,13 +11,13 @@ export default {
       'ts-jest',
       {
         useESM: true,
-        // Eliminamos la configuración 'tsconfig' aquí para que use el archivo tsconfig.json real
+        
       },
     ],
   },
   transformIgnorePatterns: ['/node_modules/'],
   
-  // Configuración de Cobertura (Usamos el proveedor por defecto 'babel' al no especificar 'v8')
+  
   collectCoverage: true,
   collectCoverageFrom: [
     'src/repositories/**/*.ts',
